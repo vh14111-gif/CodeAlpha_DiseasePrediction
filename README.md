@@ -1,3 +1,4 @@
+
 # 🫀 Heart Disease Prediction using Machine Learning
 
 ## 📌 Objective
@@ -26,3 +27,6 @@ Random Forest achieved the best balance between recall and accuracy.
 - Pandas, NumPy
 - Scikit-learn
 - Matplotlib, Seaborn
+=======
+# CodeAlpha_DiseasePrediction
+>>>>>>> 65931def43c7b69f918ce8b8d367de8481394d58
